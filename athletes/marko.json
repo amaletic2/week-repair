@@ -1,0 +1,21 @@
+{
+  "name": "Marko",
+  "goal": "Half Ironman (70.3)",
+  "race_date": "2027-01-17",
+  "week_start": "2027-01-04",
+  "situation": "A work trip cost him the last long ride and one brick session. The race is in under two weeks and he is worried he has lost fitness.",
+  "last_4_weeks_load": [520, 560, 540, 330],
+  "yesterday_was_hard": false,
+  "easy_only_through": null,
+  "banned_sports": [],
+  "minutes_available": {"Mon": 60, "Tue": 90, "Wed": 90, "Thu": 90, "Fri": 60, "Sat": 240, "Sun": 180},
+  "original_week": [
+    {"day": "Mon", "sport": "swim", "minutes": 45, "intensity": "easy"},
+    {"day": "Tue", "sport": "bike", "minutes": 75, "intensity": "threshold"},
+    {"day": "Wed", "sport": "run", "minutes": 45, "intensity": "easy"},
+    {"day": "Thu", "sport": "bike", "minutes": 60, "intensity": "tempo"},
+    {"day": "Fri", "sport": "rest", "minutes": 0, "intensity": "rest"},
+    {"day": "Sat", "sport": "bike", "minutes": 120, "intensity": "easy"},
+    {"day": "Sun", "sport": "run", "minutes": 60, "intensity": "easy"}
+  ]
+}

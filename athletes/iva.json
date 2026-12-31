@@ -1,0 +1,21 @@
+{
+  "name": "Iva",
+  "goal": "HYROX",
+  "race_date": "2027-03-06",
+  "week_start": "2027-01-04",
+  "situation": "Sore calf after a hard session yesterday, physio said no running this week. Missed two sessions. Works late on Tuesday and Thursday.",
+  "last_4_weeks_load": [280, 300, 290, 240],
+  "yesterday_was_hard": true,
+  "easy_only_through": null,
+  "banned_sports": ["run"],
+  "minutes_available": {"Mon": 60, "Tue": 0, "Wed": 75, "Thu": 0, "Fri": 60, "Sat": 90, "Sun": 90},
+  "original_week": [
+    {"day": "Mon", "sport": "run", "minutes": 60, "intensity": "threshold"},
+    {"day": "Tue", "sport": "strength", "minutes": 45, "intensity": "tempo"},
+    {"day": "Wed", "sport": "run", "minutes": 45, "intensity": "easy"},
+    {"day": "Thu", "sport": "row", "minutes": 45, "intensity": "threshold"},
+    {"day": "Fri", "sport": "rest", "minutes": 0, "intensity": "rest"},
+    {"day": "Sat", "sport": "strength", "minutes": 75, "intensity": "threshold"},
+    {"day": "Sun", "sport": "run", "minutes": 70, "intensity": "easy"}
+  ]
+}

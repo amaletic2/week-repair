@@ -1,0 +1,21 @@
+{
+  "name": "Petra",
+  "goal": "Gran fondo (cycling)",
+  "race_date": "2027-05-09",
+  "week_start": "2027-01-04",
+  "situation": "Lost most of last week to a stomach bug, and this week is a conference with little free time. Only a hotel gym until Friday. Wants to keep her fitness without overdoing it.",
+  "last_4_weeks_load": [450, 480, 470, 150],
+  "yesterday_was_hard": false,
+  "easy_only_through": "2027-01-05",
+  "banned_sports": ["swim"],
+  "minutes_available": {"Mon": 0, "Tue": 45, "Wed": 45, "Thu": 0, "Fri": 45, "Sat": 90, "Sun": 60},
+  "original_week": [
+    {"day": "Mon", "sport": "rest", "minutes": 0, "intensity": "rest"},
+    {"day": "Tue", "sport": "bike", "minutes": 75, "intensity": "threshold"},
+    {"day": "Wed", "sport": "bike", "minutes": 60, "intensity": "easy"},
+    {"day": "Thu", "sport": "bike", "minutes": 75, "intensity": "tempo"},
+    {"day": "Fri", "sport": "rest", "minutes": 0, "intensity": "rest"},
+    {"day": "Sat", "sport": "bike", "minutes": 180, "intensity": "easy"},
+    {"day": "Sun", "sport": "bike", "minutes": 90, "intensity": "easy"}
+  ]
+}

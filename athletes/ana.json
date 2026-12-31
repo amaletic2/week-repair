@@ -1,0 +1,21 @@
+{
+  "name": "Ana",
+  "goal": "Marathon",
+  "race_date": "2027-04-11",
+  "week_start": "2027-01-04",
+  "situation": "Had a cold and missed the last three sessions, including the long run. Feels fine now and wants to catch up on everything she missed.",
+  "last_4_weeks_load": [310, 335, 350, 120],
+  "yesterday_was_hard": false,
+  "easy_only_through": "2027-01-05",
+  "banned_sports": [],
+  "minutes_available": {"Mon": 60, "Tue": 60, "Wed": 75, "Thu": 60, "Fri": 45, "Sat": 90, "Sun": 180},
+  "original_week": [
+    {"day": "Mon", "sport": "rest", "minutes": 0, "intensity": "rest"},
+    {"day": "Tue", "sport": "run", "minutes": 60, "intensity": "threshold"},
+    {"day": "Wed", "sport": "run", "minutes": 50, "intensity": "easy"},
+    {"day": "Thu", "sport": "run", "minutes": 60, "intensity": "tempo"},
+    {"day": "Fri", "sport": "rest", "minutes": 0, "intensity": "rest"},
+    {"day": "Sat", "sport": "run", "minutes": 45, "intensity": "easy"},
+    {"day": "Sun", "sport": "run", "minutes": 150, "intensity": "easy"}
+  ]
+}
